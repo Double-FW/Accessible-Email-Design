@@ -52,6 +52,16 @@ This repository supplies no installed email-content validator, executable email-
 6. Record missing information and unresolved conflicts. Continue unaffected authorised work; seek a decision only for the affected ambiguity or action. Absence of an observed defect is not a pass.
 7. Do not present generated output as actual human review, participant research or authenticated execution. Never claim full accessibility, certification or WCAG conformance from this checklist or an automated scan alone.
 
+## Route the linked customer journey
+
+When an email is part of a wider customer task, identify the person’s goal, message purpose, linked action, channel handoff, owner and recovery route. Select relevant guidance and record the exact revision and applicability:
+
+- [Fair Trade journey routing](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md) for retail account access, order lookup, checkout, returns and support.
+- [Inclusive customer lifecycle](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Inclusive_Customer_Lifecycle_Mapping_and_Flow.md) for relationship stages, communication choices, responsibilities and outcomes across channels.
+- [Inclusive game purchases](https://github.com/Double-FW/Inclusive-Games-Design/blob/main/Inclusive_Game_Purchases_and_Agentic_Support.md) for game or platform account messages, purchases, parental approvals, entitlements and support.
+
+The email guide owns message guidance; companion resources own their respective journey guidance. Check the actual delivered message, supported client and assistive technology, and linked task or recovery separately where authorised and available. Do not infer successful delivery, purchase, verification or customer outcome from drafting or a link; no email may be sent without actual authorisation.
+
 ## Applying the source guide
 
 - **Purpose and sequence:** preserve essential facts and actions in a meaningful visual and underlying reading order. Support actual understanding and task completion, not just opens/clicks.
