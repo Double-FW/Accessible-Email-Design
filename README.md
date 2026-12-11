@@ -22,6 +22,16 @@ This is a documentation resource, not an installed email-content validator, send
 4. Use the [eight activities and 16 illustrative prompts](Accessible-Email-Design-RAG-and-Prompts/Content_Creation_and_Production_Activities_and_Prompts.md) with the relevant owning documents. The [RAG reference](Accessible-Email-Design-RAG-and-Prompts/RAG_Reference.md) is navigation, not an attached copy of those documents.
 5. For work spanning messages, publications and media, use the [workflow/handoff map](Production_Workflow_and_Handoff_Map.md) and the owning specialist source.
 
+## Connect email to the customer journey
+
+Use this repository to design and review the message itself, then use the relevant companion guidance to review what the person is trying to do:
+
+- [Fair Trade UX design system](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md) — retail interactions reached from an email, including account access, order lookup, checkout and returns.
+- [Inclusive customer lifecycle](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Inclusive_Customer_Lifecycle_Mapping_and_Flow.md) — the wider relationship, communication purpose, channel handoffs and outcomes over time.
+- [Inclusive Games Design](https://github.com/Double-FW/Inclusive-Games-Design/blob/main/Inclusive_Game_Purchases_and_Agentic_Support.md) — game and platform account, purchase, adult approval, entitlement and support journeys.
+
+Choose sources for the actual task and record their revisions. Check the delivered message in supported clients and assistive technology, and check its linked action or recovery journey separately. A link or a sent message does not prove that a person completed the task.
+
 ## What the guide covers
 
 - Purpose, essential information, meaningful sequence, headings and concise copy.

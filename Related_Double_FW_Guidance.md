@@ -9,11 +9,14 @@ status: "informative_navigation"
 
 # Related public guidance
 
-These repositories were confirmed public through GitHub on 20 November 2026. This records visibility at inspection, not permanent availability, legal currency, content validation or rights to copy linked works. Select sources for the actual question and retain the exact revision and heading used.
+The original repositories in this map were checked for public visibility on 20 November 2026; the Fair Trade, customer lifecycle and games routes below were checked on 11 December 2026. This records visibility at inspection, not permanent availability, legal currency, content validation or rights to copy linked works. Select sources for the actual question and retain the exact revision and heading used.
 
 | Need | Public resource | Contribution and boundary |
 | --- | --- | --- |
 | Shared meanings and evidence labels | [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles) | Scoped decisions, glossary status and source-authority boundaries. Most individual wording remains proposed. |
+| Retail journey reached from an email | [Fair Trade journey routing](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md) | Relevant account access, order lookup, checkout, returns and support guidance. Check the receiving journey separately from the message and adapt to the actual host. |
+| Customer relationship and handoffs | [Inclusive customer lifecycle](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Inclusive_Customer_Lifecycle_Mapping_and_Flow.md) | Purpose, communication choices, ownership and evidence across stages; a sent message is not a completed customer outcome. |
+| Game and platform purchase journeys | [Inclusive game purchases](https://github.com/Double-FW/Inclusive-Games-Design/blob/main/Inclusive_Game_Purchases_and_Agentic_Support.md) | Account, purchase, adult approval, entitlement and support contexts; verify actual player settings, authority and platform handoffs. |
 | Typography, spacing and presentation | [Accessible Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems) | Contextual readability and brand considerations; not a guarantee from one font or source CSS value. |
 | Clarity, processing demand and continuity | [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) | Meaning, orientation, task support and preference choices; do not infer diagnoses or remove necessary complexity automatically. |
 | Experience and brand promise | [POUR for Branding Systems and CX](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX) | Satisfactory outcomes and emotional research lenses; participant findings remain distinct from technical conformance. |
